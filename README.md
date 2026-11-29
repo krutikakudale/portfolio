@@ -63,7 +63,7 @@ For the smoothest development experience, you can also use a local server such a
 ## Project Structure
 
 ```text
-K - Portfolio/
+Portfolio/
 ├── index.html
 ├── image.jpeg
 └── README.md
